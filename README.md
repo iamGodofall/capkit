@@ -41,7 +41,7 @@ See [demo/agent-example.ts](demo/agent-example.ts)
 ## Install
 
 ```bash
-npm install capkit
+npm install github:iamGodofall/capkit
 ```
 
 ## API
